@@ -11,16 +11,6 @@ description: "Índice de los 11 formularios de Seguros: pólizas, coberturas y r
 
 Para el contrato de seguro: pólizas (vida, responsabilidad civil, defensa jurídica…), declaraciones del asegurado, comunicación del siniestro y reclamaciones a la aseguradora conforme a la Ley de Contrato de Seguro.
 
-## Cómo se usa
-
-Cuéntale a Claude qué documento necesitas y para qué caso. Esta skill busca en la lista de abajo el formulario que mejor encaja (por tipo de documento y por su nombre) y lo abre. Si hay dos o tres que encajan, te los propone para que elijas.
-
-Ejemplos de petición:
-
-- «Póliza de seguro de responsabilidad civil profesional»
-- «Comunicación del siniestro a la aseguradora»
-- «Reclamación a la aseguradora por rechazo del siniestro»
-
 ## Instrucciones para Claude
 
 ### Paso 0: Jurisprudenciator en esta skill (obligatorio)
@@ -46,11 +36,11 @@ Cita solo lo que devuelva Jurisprudenciator (artículo vigente, ECLI o ROJ, dato
 
 ### Cómo elegir
 
-Busca por tipo de documento y por nombre. Cada formulario es una skill de este plugin (`/formularios-seguros:<skill>`). Si dudas entre dos, elige el que mejor encaje con los hechos y dilo; si la petición es ambigua, propón al usuario los dos o tres formularios que mejor encajan y pregúntale cuál quiere. Las reglas del tema están en `marco.md`.
+Busca por tipo de documento y por nombre. Cada formulario es una skill de este plugin (`/formularios-seguros:<skill>`). Si dudas entre dos, elige el que mejor encaje con los hechos y dilo; si la petición es ambigua, propón al usuario los dos o tres formularios que mejor encajan y pregúntale cuál quiere. Las reglas del tema están en `marco.md` y el procedimiento obligatorio de todos los formularios, en `procedimiento.md` (ambos en esta carpeta).
 
 ### Cómo usar el formulario elegido
 
-Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (puede pasar cuando hay muchas skills instaladas), lee directamente su fichero `SKILL.md`: está en la carpeta hermana de esta (`../<skill>/SKILL.md`). Síguelo igual que si la hubieras invocado: el formulario que se rellena está en `../<skill>/assets/formulario.md` y la guía del tema es el `marco.md` de esta carpeta.
+Invoca su skill. Si no aparece en tu lista de skills disponibles, lee directamente `../<skill>/SKILL.md` y síguelo igual: el formulario está en `../<skill>/assets/formulario.md`.
 
 ### Contratos, pactos y cláusulas (9)
 
@@ -65,7 +55,6 @@ Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (pued
 | MER-0692 | Póliza de seguro de responsabilidad civil de procuradores | `poliza-seguro-responsabilidad-civil-procuradores-mer-0692` |
 | MER-0694 | Condiciones generales del seguro de accidentes | `condiciones-generales-seguro-accidentes-mer-0694` |
 | MER-0696 | Póliza tipo de seguro multirriesgo del hogar | `poliza-tipo-seguro-multirriesgo-hogar-mer-0696` |
-
 ### Escritos de trámite y otros (2)
 
 | Código | Formulario | Skill |

@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Seguros: pólizas, coberturas y reclamaciones · España (11 formularios). Para el contrato de seguro: pólizas (vida, responsabilidad civil, defensa jurídica…), declaraciones del asegurado, comunicación del siniestro y reclamaciones a la aseguradora conforme a la Ley de Contrato de Seguro. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
-    "version": "1.1.0"
+    "version": "2.0.0"
   },
   "plugins": [
     {
       "name": "formularios-seguros",
       "source": "./",
       "description": "Seguros: pólizas, coberturas y reclamaciones · España (11 formularios). Para el contrato de seguro: pólizas (vida, responsabilidad civil, defensa jurídica…), declaraciones del asegurado, comunicación del siniestro y reclamaciones a la aseguradora conforme a la Ley de Contrato de Seguro. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
-      "version": "1.1.0",
+      "version": "2.0.0",
       "category": "legal",
       "keywords": [
         "jurisprudenciator",
